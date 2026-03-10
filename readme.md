@@ -248,7 +248,9 @@ SalleServiceTest
 
 Après l’exécution :
 [Screen Recording 2026-03-10 180701.mp4](../../Videos/Screen%20Recordings/Screen%20Recording%202026-03-10%20180701.mp4)
+//
 [Screen Recording 2026-03-10 180827.mp4](../../Videos/Screen%20Recordings/Screen%20Recording%202026-03-10%20180827.mp4)
+//
 [Screen Recording 2026-03-10 180920.mp4](../../Videos/Screen%20Recordings/Screen%20Recording%202026-03-10%20180920.mp4)
 * Hibernate se connecte à MySQL
 * Les tables sont créées automatiquement
